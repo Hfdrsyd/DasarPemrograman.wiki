@@ -324,6 +324,7 @@ Pada String dapat dilakukan pengaksesan menggunakan indeks ataupun menggunakan s
 | `startswith()` | Memeriksa apakah string diawali dengan substring yang ditentukan |
 | `isnumeric()` | Memeriksa apakah string hanya terdiri dari karakter numerik |
 | `index()`   | Mengembalikan indeks dari substring (menghasilkan error jika tidak ditemukan) |
+
 Untuk penggunaan dan informasi lebih detail bisa explorasi di <a href="https://www.programiz.com/python-programming/methods/string">Referensi method pada string</a>.
 
 # Tipe Data Collection Lain
